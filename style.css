@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    background: white;
+    max-width: 1000px; /* 稍微加寬 */
+    width: 95%;
+    margin: 20px auto;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+/* 左側圖片區 */
+.card-visual {
+    flex: 1 1 400px;
+    background-color: #CDE6D8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px; /* 確保有最小高度 */
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block; /* 消除圖片底部空隙 */
+}
+
+/* 右側內容區 */
+.card-content {
+    flex: 1 1 450px; /* 給文字區多一點空間 */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1.brand-title {
+    font-size: 2.2rem;
+    color: #5885F3;
+    margin: 0 0 15px 0;
+    line-height: 1.1;
+}
+
+.highlight {
+    color: #5885F3;
+    font-weight: 700;
+}
+
+.greeting {
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.intro-text {
+    line-height: 1.5;
+    color: #444;
+    margin-bottom: 15px; /* 段落間距 */
+    font-size: 0.95rem;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin: 15px 0;
+    width: 100%;
+}
+
+.details-section h2 {
+    font-size: 1rem;
+    color: #88C6A3;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.info-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-item .label {
+    font-size: 0.85rem;
+    color: #8858f3; /* 標題用藍紫色區分 */
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.info-item .value, .time-list {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.time-list div {
+    margin-bottom: 2px;
+    font-family: monospace; /* 讓時間對齊好看一點 */
+    font-size: 0.9rem;
+}
+
+.highlight-blue {
+    color: #5885F3;
+    font-weight: 700;
+}
+
+.footer-section {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.signature {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    font-style: italic;
+}
+
+.cta-button {
+    background-color: #5885F3;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px; /* 方圓角比較商務 */
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #4068c9;
+}
+
+/* 動畫設定維持不變 */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+.delay-4 { animation-delay: 0.4s; }
+.delay-5 { animation-delay: 0.5s; }
+
+@media (max-width: 768px) {
+    .card-content { padding: 25px; }
+    .footer-section { flex-direction: column; align-items: flex-start; gap: 20px; }
+    .cta-button { width: 100%; text-align: center; }
+}
